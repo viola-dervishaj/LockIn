@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | LockIn</title>
+
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="stylesheet" href="CSS/register.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html">LockIn</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="leaderboard.html">Leaderboard</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html" class="active">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="register">
+        <div class="register-info">
+          <span class="badge">🔒 Free forever</span>
+          <h1>Start your <span class="glow">streak</span> today.</h1>
+          <p>
+            Create your account, set a daily goal and earn your first XP before
+            your coffee gets cold.
+          </p>
+
+          <ul class="perks">
+            <li><span>⏱️</span> Focus timer with Pomodoro sessions</li>
+            <li><span>⚡</span> XP, levels and badges for every task</li>
+            <li><span>🏆</span> Your name on the leaderboard</li>
+          </ul>
+
+          <div class="preview">
+            <div class="preview-top">
+              <span class="avatar">🎓</span>
+              <div>
+                <h3 id="preview-name">New student</h3>
+                <p id="preview-goal">Level 1</p>
+              </div>
+            </div>
+            <div class="xp-bar">
+              <div class="xp-fill" id="xp-fill"></div>
+            </div>
+            <p class="xp-text">
+              <span id="xp-value">0</span> / 50XP to unlock your first badge
+            </p>
+          </div>
+        </div>
+
+        <form class="register-form" id="register-form" novalidate>
+          <h2>Create your account</h2>
+
+          <div class="field">
+            <label for="fullname">Full name</label>
+            <input
+              type="text"
+              name="fullname"
+              id="fullname"
+              placeholder="e.g. Viola Dervishaj"
+              autocomplete="name"
+              required
+            />
+            <p class="error" id="fullname-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              name="username"
+              id="username"
+              placeholder="e.g. viola_lockin"
+              autocomplete="username"
+              required
+            />
+            <p class="error" id="username-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+            <p class="error" id="email-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="At least 8 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="toggle-btn" id="toggle-password">
+                Show
+              </button>
+            </div>
+            <p class="error" id="password-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="confirm">Confirm password</label>
+            <input
+              type="password"
+              id="confirm"
+              name="confirm"
+              placeholder="Type it again"
+              autocomplete="new-password"
+              required
+            />
+            <p class="error" id="confirm-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="subject">What are you studying?</label>
+            <select name="subject" id="subject" required>
+              <option value="" selected>Choose your field</option>
+              <option>Computer Science</option>
+              <option>Medicine</option>
+              <option>Law</option>
+              <option>Economics</option>
+              <option>Architecture</option>
+              <option>Languages</option>
+              <option>Other</option>
+            </select>
+            <p class="error" id="subject-error"></p>
+          </div>
+
+          <fieldset class="field" id="goal-field">
+            <legend>Daily study goal</legend>
+            <div class="chips">
+              <label
+                ><input type="radio" name="goal" value="30 min" required /><span
+                  >30 min</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="goal" value="1 h" /><span
+                  >1 h</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="goal" value="2 h" /><span
+                  >2 h</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="goal" value="3 h+" /><span
+                  >3 h+</span
+                ></label
+              >
+            </div>
+            <p class="error" id="goal-error"></p>
+          </fieldset>
+
+          <div class="field check">
+            <input type="checkbox" name="terms" id="terms" required />
+            <label for="terms"
+              >I agree to the <a href="terms.html" target="_blank">terms</a> and
+              promise to actually lock in.</label
+            >
+            <p class="error" id="terms-error"></p>
+          </div>
+
+          <button type="submit" class="btn">Create account</button>
+
+          <p class="success" id="success"></p>
+
+          <p class="switch">
+            Already have an account? <a href="login.html">Log in</a>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Stay locked in or stay delusional. LockIn © 2026</p>
+    </footer>
+
+    <script src="JavaScript/register.js"></script>
+  </body>
+</html>
