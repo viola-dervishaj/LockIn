@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | LockIn</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/login.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">LockIn</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="login.html" class="active">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="register login-section">
+            <div class="register-info">
+                <span class="badge">🔥 Streak check</span>
+                <h1>Welcome back, <span class="glow">lock in</span></h1>
+                <p>Sign in to continue your focus sessions, protect your streak and climb the leaderboard.</p>
+
+                <ul class="perks">
+                    <li><span>⏱️</span>Pick up right where your timer left off.</li>
+                    <li><span>🔥</span>Keep your daily study streak alive.</li>
+                    <li><span>📈</span>Track your XP and weekly ranking.</li>
+                </ul>
+            </div>
+
+            <form class="register-form auth-box" id="login-form">
+                <h2>Log in to your account</h2>
+
+                <div class="field">
+                    <label for="user">Username or email</label>
+                    <input type="text" name="user" id="user" placeholder="you@example.com" autocomplete="username"
+                        required>
+                    <p class="error" id="user-err"></p>
+                </div>
+
+                <div class="field">
+                    <label for="pass">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" name="pass" id="pass" placeholder="Enter your password"
+                            autocomplete="current-password" required>
+                        <button type="button" class="show-btn" id="show-pass">Show</button>
+                    </div>
+                    <p class="error" id="pass-err"></p>
+                </div>
+
+                <div class="field opts">
+                    <label class="check">
+                        <input type="checkbox" name="remember" id="remember">
+                        <span>Remember me</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn">Log in</button>
+                <p class="success" id="msg"></p>
+                <p class="switch">Don't have an account yet? <a href="register.html">Create one</a></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Stay locked in or stay delusional. LockIn © 2026</p>
+    </footer>
+
+    <script src="JavaScript/login.js"></script>
+</body>
+
+</html>
