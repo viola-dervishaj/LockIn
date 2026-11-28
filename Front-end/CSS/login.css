@@ -27,10 +27,6 @@
     margin-bottom: 14px;
 }
 
-.glow {
-    color: #ff9f68;
-}
-
 .register-info>p {
     color: #b8a5c9;
     margin-top: 12px;
@@ -56,10 +52,6 @@
     border-radius: 20px;
     color: #fff4e6;
     font-size: 14px;
-}
-
-.perks li span {
-    font-size: 18px;
 }
 
 .register-form.auth-box {
@@ -188,23 +180,6 @@
     font-weight: 600;
 }
 
-.switch {
-    color: #b8a5c9;
-    font-size: 14px;
-    text-align: center;
-}
-
-.switch a {
-    color: #ff9f68;
-    text-decoration: none;
-    font-weight: 600;
-    transition: color 0.2s;
-}
-
-.switch a:hover {
-    color: #5eeed4;
-    text-decoration: underline;
-}
 
 @media (max-width: 700px) {
     .register-form.auth-box {
