@@ -1,4 +1,3 @@
-// 1. Merr elementet nga faqja
 const form = document.getElementById("register-form");
 const fullname = document.getElementById("fullname");
 const username = document.getElementById("username");
@@ -14,6 +13,8 @@ const success = document.getElementById("success");
 const previewName = document.getElementById("preview-name");
 const xpValue = document.getElementById("xp-value");
 const xpFill = document.getElementById("xp-fill");
+const avatar = document.getElementById("avatar");
+const previewGoal = document.getElementById("preview-goal");
 
 toggleButton.addEventListener("click", function () {
   if (password.type === "password") {
@@ -51,6 +52,37 @@ form.addEventListener("input", function () {
     previewName.textContent = "@" + username.value;
   } else {
     previewName.textContent = "New student";
+  }
+
+  previewGoal.textContent = "Level 1";
+  for (let i = 0; i < goals.length; i++) {
+    if (goals[i].checked) {
+      previewGoal.textContent = "Daily goal: " + goals[i].value;
+    }
+  }
+
+  if (subject.value === "Computer Science") {
+    avatar.textContent = "💻";
+  } else if (subject.value === "Medicine") {
+    avatar.textContent = "🩺";
+  } else if (subject.value === "Law") {
+    avatar.textContent = "⚖️";
+  } else if (subject.value === "Economics") {
+    avatar.textContent = "📈";
+  } else if (subject.value === "Architecture") {
+    avatar.textContent = "📐";
+  } else if (subject.value === "Languages") {
+    avatar.textContent = "🌍";
+  } else {
+    avatar.textContent = "🎓";
+  }
+
+  if (xp === 50) {
+    xpFill.style.background = "#5eead4";
+    form.style.borderColor = "#5eead4";
+  } else {
+    xpFill.style.background = "#ff9f68";
+    form.style.borderColor = "#4a2d5e";
   }
 });
 

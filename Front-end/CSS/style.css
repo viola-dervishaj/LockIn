@@ -172,7 +172,6 @@ h2 {
   padding: 1.5rem;
   background: #2a1838;
   border: 1px solid #4a2d5e;
-  border-left: 4px solid #5eead4;
   border-radius: 20px;
   color: #b8a5c9;
 }
@@ -187,6 +186,21 @@ footer {
   text-align: center;
   padding: 1.5rem;
   color: #b8a5c0;
+}
+
+footer a {
+  color: #ff9f68;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: #5eead4;
+}
+
+footer p {
+  margin-bottom: 6px;
 }
 
 @media (max-width: 700px) {

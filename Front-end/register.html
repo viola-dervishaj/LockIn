@@ -40,7 +40,7 @@
 
           <div class="preview">
             <div class="preview-top">
-              <span class="avatar">🎓</span>
+              <span class="avatar" id="avatar">🎓</span>
               <div>
                 <h3 id="preview-name">New student</h3>
                 <p id="preview-goal">Level 1</p>
@@ -130,16 +130,19 @@
 
           <div class="field">
             <label for="subject">What are you studying?</label>
-            <select name="subject" id="subject" required>
-              <option value="" selected>Choose your field</option>
-              <option>Computer Science</option>
-              <option>Medicine</option>
-              <option>Law</option>
-              <option>Economics</option>
-              <option>Architecture</option>
-              <option>Languages</option>
-              <option>Other</option>
-            </select>
+            <div class="select-wrap">
+              <select name="subject" id="subject" required>
+                <option value="" selected>Choose your field</option>
+                <option>Computer Science</option>
+                <option>Medicine</option>
+                <option>Law</option>
+                <option>Economics</option>
+                <option>Architecture</option>
+                <option>Languages</option>
+                <option>Other</option>
+              </select>
+              <span class="arrow">▾</span>
+            </div>
             <p class="error" id="subject-error"></p>
           </div>
 
@@ -191,6 +194,10 @@
     </main>
 
     <footer>
+      <p>
+        <a href="features.html">Features</a> · <a href="terms.html">Terms</a> ·
+        <a href="register.html">Join LockIn</a>
+      </p>
       <p>Stay locked in or stay delusional. LockIn © 2026</p>
     </footer>
 
