@@ -210,3 +210,31 @@ td.rank {
   color: #b8a5c9;
   margin-top: 16px;
 }
+
+
+@media (max-width:700px) {
+  .tabs {
+    flex-wrap: wrap;
+  }
+
+  .top-three {
+    align-items: stretch;
+  }
+
+  .top-three article,
+  .top-three article.first {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  th,
+  td {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .you {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
