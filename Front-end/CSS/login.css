@@ -1,192 +1,204 @@
-.login-section {
-    max-width: 100%;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 24px;
+.register.login-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 48px;
 }
 
 .register-info {
-    flex: 1 1 360px;
-    width: 100%;
-    max-width: 480px;
+  flex: 1 1 360px;
+  width: 100%;
+  max-width: 480px;
 }
 
 .badge {
-    display: inline-block;
-    max-width: fit-content;
-    padding: 6px 14px;
-    background-color: #2a1838;
-    border: 1px solid #4a2d5e;
-    border-radius: 999px;
-    color: #5eeed4;
-    font-size: 13px;
-    font-weight: 600;
-    margin-bottom: 14px;
+  display: inline-block;
+  max-width: fit-content;
+  padding: 6px 14px;
+  background-color: #2a1838;
+  border: 1px solid #4a2d5e;
+  border-radius: 999px;
+  color: #5eead4;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
 }
 
-.register-info>p {
-    color: #b8a5c9;
-    margin-top: 12px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-    font-size: 15px;
+.register-info > p {
+  color: #b8a5c9;
+  margin-top: 12px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-size: 15px;
 }
 
 .perks {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .perks li {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 16px;
-    background: #2a1838;
-    border: 1px solid #4a2d5e;
-    border-radius: 20px;
-    color: #fff4e6;
-    font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: #2a1838;
+  border: 1px solid #4a2d5e;
+  border-radius: 20px;
+  color: #fff4e6;
+  font-size: 14px;
 }
 
 .register-form.auth-box {
-    flex: 1 1 340px;
-    width: 100%;
-    max-width: 440px;
-    background: #2a1838;
-    border: 1px solid #4a2d5e;
-    border-radius: 20px;
-    padding: 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
+  justify-content: center;
+  flex: 1 1 340px;
+  width: 100%;
+  max-width: 440px;
+  background: #2a1838;
+  border: 1px solid #4a2d5e;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 .auth-box h2 {
-    text-align: left;
-    margin-bottom: 6px;
-    font-size: 24px;
+  text-align: left;
+  margin-bottom: 6px;
+  font-size: 24px;
 }
 
 .field {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
 }
 
 .field label {
-    font-size: 14px;
-    font-weight: 600;
-    color: #fff4e6;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff4e6;
 }
 
 .field input[type="text"],
 .field input[type="password"] {
-    width: 100%;
-    padding: 12px 14px;
-    background: #1b1024;
-    border: 1px solid #4a2d5e;
-    border-radius: 12px;
-    color: #fff4e6;
-    font-size: 15px;
-    transition: border-color 0.2s;
+  width: 100%;
+  padding: 12px 14px;
+  background: #1b1024;
+  border: 1px solid #4a2d5e;
+  border-radius: 12px;
+  color: #fff4e6;
+  font-size: 15px;
+  transition: border-color 0.2s;
 }
 
 .field input[type="text"]:focus,
 .field input[type="password"]:focus {
-    outline: none;
-    border-color: #ff9f68;
+  outline: none;
+  border-color: #ff9f68;
 }
 
 .password-wrap {
-    position: relative;
-    display: flex;
-    align-items: center;
-    width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
 }
 
 .password-wrap input {
-    width: 100%;
-    padding-right: 72px;
+  width: 100%;
+  padding-right: 72px;
 }
 
 .show-btn {
-    position: absolute;
-    right: 8px;
-    padding: 6px 12px;
-    background: #2a1838;
-    color: #fff4e6;
-    border: 1px solid #4a2d5e;
-    border-radius: 10px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: border-color 0.2s, color 0.2s;
+  position: absolute;
+  right: 8px;
+  padding: 6px 12px;
+  background: #2a1838;
+  color: #fff4e6;
+  border: 1px solid #4a2d5e;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
 }
 
 .show-btn:hover {
-    border-color: #ff9f68;
-    color: #5eeed4;
+  border-color: #ff9f68;
+  color: #5eead4;
 }
 
-.opts {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    width: 100%;
-    margin-top: 2px;
+.field.opts {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  margin-top: 2px;
+}
+
+.forgot {
+  color: #5eead4;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  color: #ff9f68;
 }
 
 .check {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #b8a5c9;
-    font-size: 14px;
-    cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b8a5c9;
+  font-size: 14px;
+  cursor: pointer;
 }
 
 .check input[type="checkbox"] {
-    width: 16px;
-    height: 16px;
-    accent-color: #ff9f68;
-    cursor: pointer;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  accent-color: #ff9f68;
+  cursor: pointer;
 }
 
 .auth-box .btn {
-    width: 100%;
-    text-align: center;
-    border: none;
-    cursor: pointer;
+  width: 100%;
+  text-align: center;
+  border: none;
+  cursor: pointer;
 }
 
 .error {
-    color: #ff9f68;
-    font-size: 13px;
-    min-height: 16px;
+  color: #ff9f68;
+  font-size: 13px;
 }
 
 .success {
-    color: #5eeed4;
-    font-size: 14px;
-    font-weight: 600;
+  color: #5eead4;
+  font-size: 14px;
+  font-weight: 600;
 }
 
-
 @media (max-width: 700px) {
-    .register-form.auth-box {
-        padding: 20px;
-    }
+  .register-form.auth-box {
+    padding: 20px;
+  }
 
-    .auth-box h2 {
-        font-size: 20px;
-    }
+  .auth-box h2 {
+    font-size: 20px;
+  }
 }
