@@ -1,75 +1,72 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Forgot password | LockIn</title>
 
-    <link rel="stylesheet" href="CSS/style.css" />
-    <link rel="stylesheet" href="CSS/register.css" />
-  </head>
-  <body>
-    <header>
-      <a href="index.html">LockIn</a>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="leaderboard.html">Leaderboard</a></li>
-          <li><a href="login.html" class="active">Login</a></li>
-          <li><a href="register.html">Register</a></li>
-        </ul>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forgot password | LockIn</title>
 
-    <main>
-      <section class="hero">
-        <span class="badge">🔑 Password reset</span>
-        <h1>Forgot your <span class="glow">password</span>?</h1>
-        <p>
-          No stress, it happens to the best of us. Enter your email and we'll
-          send you a link to reset it.
-        </p>
-      </section>
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="CSS/register.css" />
+</head>
 
-      <section class="register">
-        <form class="register-form">
-          <h2>Reset your password</h2>
+<body>
+  <header>
+    <a href="index.html">LockIn</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="leaderboard.html">Leaderboard</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
 
-          <div class="field">
-            <label for="email">Email</label>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              placeholder="you@example.com"
-              autocomplete="email"
-              required
-            />
-          </div>
-
-          <button type="submit" class="btn">Send reset link</button>
-
-          <p class="switch">
-            Remembered it? <a href="login.html">Back to login</a>
-          </p>
-        </form>
-      </section>
-
-      <aside class="tip">
-        <p>
-          <strong>Tip: </strong>Check your spam folder if the email doesn't show
-          up in a few minutes.
-        </p>
-      </aside>
-    </main>
-
-    <footer>
+  <main>
+    <section class="hero">
+      <span class="badge">🔑 Password reset</span>
+      <h1>Forgot your <span class="glow">password</span>?</h1>
       <p>
-        <a href="features.html">Features</a> · <a href="terms.html">Terms</a> ·
-        <a href="register.html">Join LockIn</a>
+        No stress, it happens to the best of us. Enter your email and we'll
+        send you a link to reset it.
       </p>
-      <p>Stay locked in or stay delusional. LockIn © 2026</p>
-    </footer>
-  </body>
+    </section>
+
+    <section class="register">
+      <form class="register-form">
+        <h2>Reset your password</h2>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+
+        <button type="submit" class="btn">Send reset link</button>
+
+        <p class="switch">
+          Remembered it? <a href="login.html">Back to login</a>
+        </p>
+      </form>
+    </section>
+
+    <aside class="tip">
+      <p>
+        <strong>Tip: </strong>Check your spam folder if the email doesn't show
+        up in a few minutes.
+      </p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>
+      <a href="features.html">Features</a> · <a href="terms.html">Terms</a> ·
+      <a href="register.html">Join LockIn</a>
+    </p>
+    <p>Stay locked in or stay delusional. LockIn © 2026</p>
+  </footer>
+  <script src="JavaScript/forgot.js"></script>
+</body>
+
 </html>
