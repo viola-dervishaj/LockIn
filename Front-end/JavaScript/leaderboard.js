@@ -14,3 +14,21 @@ for (var i = 0; i < buttons.length; i++) {
     document.getElementById(this.dataset.board).classList.add("active");
   });
 }
+var searchInput = document.getElementById("search");
+
+if (searchInput) {
+  searchInput.addEventListener("input", function () {
+    var query = searchInput.value.toLowerCase();
+    var activeBoard = document.querySelector(".board.active");
+    var rows = activeBoard.querySelectorAll("tbody tr");
+
+    for (var i = 0; i < rows.length; i++) {
+      var name = rows[i].querySelectorAll("td")[1].textContent.toLowerCase();
+      if (name.indexOf(query) !== -1) {
+        rows[i].style.display = "";
+      } else {
+        rows[i].style.display = "none";
+      }
+    }
+  });
+}
