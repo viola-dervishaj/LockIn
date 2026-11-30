@@ -10,7 +10,6 @@ document.addEventListener("DOMContentLoaded", function () {
             event.preventDefault();
 
             var email = emailInput.value.trim();
-            alert("Email-i qe keni shkruar: [" + email + "]");
 
             if (email === "" || email.indexOf("@") === -1 || email.indexOf(".") === -1) {
                 msg.className = "error";
