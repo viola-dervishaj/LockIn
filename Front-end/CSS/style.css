@@ -203,6 +203,83 @@ footer p {
   margin-bottom: 6px;
 }
 
+.slider {
+  text-align: center;
+}
+
+.slides {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.slide {
+  display: none;
+  background: #2a1838;
+  border: 1px solid #4a2d5e;
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.slide.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.slide span {
+  font-size: 2.5rem;
+}
+
+.slide h3 {
+  color: #ff9f68;
+}
+
+.slide p {
+  color: #b8a5c9;
+}
+
+.slider-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.slider-btn {
+  width: 40px;
+  height: 40px;
+  background: #2a1838;
+  color: #fff4e6;
+  border: 1px solid #4a2d5e;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.slider-btn:hover {
+  color: #ff9f68;
+  border-color: #ff9f68;
+}
+
+.dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #4a2d5e;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #ff9f68;
+}
+
 @media (max-width: 700px) {
   header {
     flex-direction: column;
