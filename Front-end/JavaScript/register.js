@@ -16,6 +16,12 @@ const xpFill = document.getElementById("xp-fill");
 const avatar = document.getElementById("avatar");
 const previewGoal = document.getElementById("preview-goal");
 
+const nameRegex = /^[A-Za-zËëÇç ]{3,}$/; // vetem shkronja dhe hapesira, min 3
+const usernameRegex = /^[a-zA-Z0-9_]{3,15}$/; // shkronja, numra, _ (3-15)
+const emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+const hasLetter = /[a-zA-Z]/;
+const hasNumber = /[0-9]/;
+
 toggleButton.addEventListener("click", function () {
   if (password.type === "password") {
     password.type = "text";
@@ -87,27 +93,26 @@ form.addEventListener("input", function () {
 });
 
 form.addEventListener("submit", function (event) {
-  event.preventDefault(); // mos e dergo formularin, se e kontrollojme vete
-
+  event.preventDefault();
   let allOk = true;
 
-  if (fullname.value.length < 3) {
+  if (!nameRegex.test(fullname.value.trim())) {
     document.getElementById("fullname-error").textContent =
-      "Enter your full name (at least 3 letters).";
+      "Use only letters (at least 3).";
     allOk = false;
   } else {
     document.getElementById("fullname-error").textContent = "";
   }
 
-  if (username.value.length < 3) {
+  if (!usernameRegex.test(username.value)) {
     document.getElementById("username-error").textContent =
-      "Username must have at least 3 characters.";
+      "3-15 characters: letters, numbers or _ only.";
     allOk = false;
   } else {
     document.getElementById("username-error").textContent = "";
   }
 
-  if (!email.value.includes("@") || !email.value.includes(".")) {
+  if (!emailRegex.test(email.value.trim())) {
     document.getElementById("email-error").textContent =
       "Enter a valid email address.";
     allOk = false;
@@ -115,9 +120,13 @@ form.addEventListener("submit", function (event) {
     document.getElementById("email-error").textContent = "";
   }
 
-  if (password.value.length < 8) {
+  if (
+    password.value.length < 8 ||
+    !hasLetter.test(password.value) ||
+    !hasNumber.test(password.value)
+  ) {
     document.getElementById("password-error").textContent =
-      "Password must have at least 8 characters.";
+      "At least 8 characters, with a letter and a number.";
     allOk = false;
   } else {
     document.getElementById("password-error").textContent = "";
