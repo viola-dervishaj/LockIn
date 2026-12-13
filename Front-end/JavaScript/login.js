@@ -8,6 +8,26 @@ document.addEventListener("DOMContentLoaded", () => {
   const passErr = document.getElementById("pass-err");
   const msg = document.getElementById("msg");
 
+  const submitBtn = form.querySelector('button[type="submit"]');
+  let attempts = 0;
+
+  function lockButton(seconds) {
+    submitBtn.disabled = true;
+    const originalText = submitBtn.textContent;
+
+    const timer = setInterval(() => {
+      submitBtn.textContent = "Try again in " + seconds + "s";
+      seconds--;
+
+      if (seconds < 0) {
+        clearInterval(timer);
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+        attempts = 0;
+      }
+    }, 1000);
+  }
+
   const savedUser = localStorage.getItem("lockin_user");
   if (savedUser && userInput) {
     userInput.value = savedUser;
@@ -45,12 +65,15 @@ document.addEventListener("DOMContentLoaded", () => {
       userErr.textContent = "";
       passErr.textContent = "";
       msg.textContent = "";
-
       const userValue = userInput.value.trim();
       const passValue = passInput.value;
 
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)*\.[a-zA-Z]{2,}$/;
       if (userValue === "") {
-        userErr.textContent = "Please enter your username or email.";
+        userErr.textContent = "Please enter your email.";
+        valid = false;
+      } else if (!emailRegex.test(userValue)) {
+        userErr.textContent = "Please enter a valid email address.";
         valid = false;
       }
 
@@ -62,6 +85,13 @@ document.addEventListener("DOMContentLoaded", () => {
         valid = false;
       }
 
+      if (!valid) {
+        attempts++;
+        if (attempts >= 5) {
+          lockButton(30);
+        }
+        return;
+      }
       if (valid) {
         if (rememberInput && rememberInput.checked) {
           localStorage.setItem("lockin_user", userValue);
@@ -69,7 +99,16 @@ document.addEventListener("DOMContentLoaded", () => {
           localStorage.removeItem("lockin_user");
         }
 
-        msg.textContent = "Login form is valid. Ready to connect to backend";
+        const today = new Date().toDateString();
+        let streak = Number(localStorage.getItem("lockin_streak")) || 0;
+
+        if (localStorage.getItem("lockin_last_login") !== today) {
+          streak = streak + 1;
+          localStorage.setItem("lockin_streak", streak);
+          localStorage.setItem("lockin_last_login", today);
+        }
+
+        msg.textContent = "Welcome back! 🔥 " + streak + "-day streak";
       }
     });
   }
